@@ -4,6 +4,7 @@
     <meta charset="utf-8">
      <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <link rel="icon" href="favicon.svg">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
      <style>
 @import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
 
@@ -24,6 +25,7 @@ dl { list-style-type: none; margin: 0; padding: 0; }
 dd { margin-left: 2vw; }
 dt { margin-top: 1vw; }
 dd { margin-bottom: 1vw; }
+dt .platform-icon { display: inline-block; width: 1.25em; margin-right: 0.35em; text-align: center; }
 nav a { color: #fcfcfc; background-color: #3a8a8a; padding: 0.5vw; text-decoration: none; border-radius: 0.5vw; border: 1px solid #003a3a; }
 a.link-anchor { position: absolute; transform: translateX(10%); opacity: 0; transition: opacity 0.2s; vertical-align: middle; }
 h3:hover a.link-anchor, h3:focus-within a.link-anchor { opacity: 1;}
@@ -58,11 +60,11 @@ footer { font-size: 2vw; }
                 <span>🔗</span></a>
             </h3>
             <dl>
-            <dt><strong>Windows</strong></dt>
+            <dt><strong><i class="fa-brands fa-windows platform-icon" aria-hidden="true"></i>Windows</strong></dt>
             <dd>
                 <a href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-win-x64-26.07-installer.exe">Installer (x64)</a> - 
                 <a href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-win-x64-26.07.zip">Portable (x64)</a></dd>
-            <dt><strong>Linux</strong></dt>
+            <dt><strong><i class="fa-brands fa-linux platform-icon" aria-hidden="true"></i>Linux</strong></dt>
             <dd>
                 <a href="https://flathub.org/en/apps/io.github.mpc_qt.mpc-qt">Flatpak</a> - 
                 <a href="https://github.com/mpc-qt/mpc-qt/releases/latest/download/mpc-qt-linux-x64-26.07.AppImage">AppImage</a> - 
@@ -83,21 +85,21 @@ footer { font-size: 2vw; }
             <p>These allow you to test the latest unreleased version of MPC-QT.<br/>
                 They are updated after each commit to the main repository.
             <dl>
-            <dt><strong>Windows</strong></dt>
+            <dt><strong><i class="fa-brands fa-windows platform-icon" aria-hidden="true"></i>Windows</strong></dt>
             <dd>
                 <a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-x64-continuous-installer.exe">Installer (x64)</a> - 
                 <a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-x64-continuous.zip">Portable (x64)</a> — 
                 <a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-arm64-continuous-installer.exe">Installer (ARM64)</a> - 
                 <a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-win-arm64-continuous.zip">Portable (ARM64)</a>
             </dd>
-            <dt><strong>Linux</strong></dt>
+            <dt><strong><i class="fa-brands fa-linux platform-icon" aria-hidden="true"></i>Linux</strong></dt>
             <dd>
                 <a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.flatpak">Flatpak</a> - 
                 <a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.AppImage">AppImage</a> - 
                 <a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-continuous.zip">executable only</a> 
                 (<a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-linux-x64-debug_symbols-continuous.zip">debugging symbols</a>)
             </dd>
-            <dt><strong>macOS</strong></dt>
+            <dt><strong><i class="fa-brands fa-apple platform-icon" aria-hidden="true"></i>macOS</strong></dt>
             <dd><a href="https://github.com/mpc-qt/dev-builds/releases/download/continuous/mpc-qt-macos-arm64-continuous.zip">App bundle</a>
             </dd>
             </dl>
